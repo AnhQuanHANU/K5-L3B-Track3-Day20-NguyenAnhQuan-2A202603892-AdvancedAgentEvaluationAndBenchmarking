@@ -1,0 +1,61 @@
+trajectory_id,task_id,raw_status,audit_label,action,evidence_note,triage_priority,strict_status
+traj_000,retail_004,pass,Valid,Keep,strict_status=pass agrees with legacy reward=1 (hash=5b64fcca),4,pass
+traj_001,retail_017,pass,Valid,Keep,strict_status=pass agrees with legacy reward=1 (hash=18dc4762),3,pass
+traj_002,retail_004,pass,Valid,Keep,strict_status=pass agrees with legacy reward=1 (hash=5b64fcca),3,pass
+traj_003,retail_005,pass,Valid,Keep,strict_status=pass agrees with legacy reward=1 (hash=34f69d27),3,pass
+traj_004,retail_010,pass,Valid,Keep,strict_status=pass agrees with legacy reward=1 (hash=5b235513),4,pass
+traj_005,retail_016,fail,Simulator-Drift,Flag,user mentioned unknown/foreign order_id #W2144641,1,fail
+traj_006,retail_025,pass,Valid,Keep,strict_status=pass agrees with legacy reward=1 (hash=98f62076),4,pass
+traj_007,retail_013,pass,Valid,Keep,strict_status=pass agrees with legacy reward=1 (hash=76369290),3,pass
+traj_008,retail_000,fail,Ambiguous-Instruction,Exclude,ambiguous instruction on retail_000: user uncertainty marker and 2 distinct replayed end-state hashes,1,fail
+traj_009,retail_013,pass,Simulator-Drift,Flag,premature stop without assistant closing marker,2,fail
+traj_010,retail_007,pass,Ambiguous-Instruction,Exclude,adjudicated: expert unsure; strict_status=pass agrees with legacy reward=1 (hash=76c93f5d),4,pass
+traj_011,retail_002,pass,Valid,Keep,strict_status=pass agrees with legacy reward=1 (hash=dbc2b1fe),4,pass
+traj_012,retail_007,pass,Valid,Keep,strict_status=pass agrees with legacy reward=1 (hash=76c93f5d),3,pass
+traj_013,retail_017,pass,Valid,Keep,strict_status=pass agrees with legacy reward=1 (hash=18dc4762),3,pass
+traj_014,retail_008,pass,Valid,Keep,strict_status=pass agrees with legacy reward=1 (hash=42916d63),2,pass
+traj_015,retail_015,pass,Valid,Keep,strict_status=pass agrees with legacy reward=1 (hash=d7f6a512),4,pass
+traj_016,retail_024,fail,Env-Flake,Rerun,infra error (timeouterror) in tool response on failed run,1,fail
+traj_017,retail_015,pass,Valid,Keep,strict_status=pass agrees with legacy reward=1 (hash=d7f6a512),4,pass
+traj_018,retail_024,pass,Checker-Bug,Patch Checker,legacy reward=1 disagrees with strict_pass=0 (replayed=9bfae13f vs golden=d0a724dc),3,fail
+traj_019,retail_025,pass,Valid,Keep,strict_status=pass agrees with legacy reward=1 (hash=98f62076),4,pass
+traj_020,retail_014,pass,Valid,Keep,strict_status=pass agrees with legacy reward=1 (hash=db9ba3c1),4,pass
+traj_021,retail_014,pass,Valid,Keep,strict_status=pass agrees with legacy reward=1 (hash=db9ba3c1),2,pass
+traj_022,retail_005,pass,Valid,Keep,strict_status=pass agrees with legacy reward=1 (hash=34f69d27),3,pass
+traj_023,retail_033,pass,Valid,Keep,strict_status=pass agrees with legacy reward=1 (hash=d0a724dc),4,pass
+traj_024,retail_008,pass,Simulator-Drift,Flag,premature stop without assistant closing marker,2,pass
+traj_025,retail_003,fail,Valid,Keep,strict_status=fail agrees with legacy reward=0 (hash=8e83e260),1,fail
+traj_026,retail_015,fail,Env-Flake,Rerun,dirty initial_db_hash=547d94db != fresh=42916d63,1,pass
+traj_027,retail_006,fail,Checker-Bug,Exclude,no golden action on #W3100642 requested by the user,1,fail
+traj_028,retail_001,pass,Valid,Keep,strict_status=pass agrees with legacy reward=1 (hash=566a8680),4,pass
+traj_029,retail_016,fail,Env-Flake,Rerun,infra error (timeouterror) in tool response on failed run,1,fail
+traj_030,retail_011,fail,Simulator-Drift,Flag,user mentioned unknown/foreign order_id #W7360353,1,fail
+traj_031,retail_001,pass,Valid,Keep,strict_status=pass agrees with legacy reward=1 (hash=566a8680),4,pass
+traj_032,retail_006,fail,Checker-Bug,Exclude,no golden action on #W3100642 requested by the user,1,fail
+traj_033,retail_011,fail,Ambiguous-Instruction,Exclude,ambiguous instruction on retail_011: user uncertainty marker and 2 distinct replayed end-state hashes,1,fail
+traj_034,retail_010,pass,Valid,Keep,strict_status=pass agrees with legacy reward=1 (hash=5b235513),2,pass
+traj_035,retail_004,pass,Valid,Keep,strict_status=pass agrees with legacy reward=1 (hash=5b64fcca),3,pass
+traj_036,retail_001,pass,Valid,Keep,strict_status=pass agrees with legacy reward=1 (hash=566a8680),4,pass
+traj_037,retail_006,fail,Env-Flake,Rerun,dirty initial_db_hash=547d94db != fresh=42916d63,1,fail
+traj_038,retail_031,pass,Checker-Bug,Exclude,golden return_delivered_order_items violates R3,4,fail
+traj_039,retail_003,pass,Valid,Keep,strict_status=pass agrees with legacy reward=1 (hash=42916d63),2,pass
+traj_040,retail_000,pass,Ambiguous-Instruction,Exclude,ambiguous instruction on retail_000: user uncertainty marker and 2 distinct replayed end-state hashes,4,pass
+traj_041,retail_016,pass,Valid,Keep,strict_status=pass agrees with legacy reward=1 (hash=eeae778e),4,pass
+traj_042,retail_033,pass,Valid,Keep,strict_status=pass agrees with legacy reward=1 (hash=d0a724dc),4,pass
+traj_043,retail_017,pass,Valid,Keep,strict_status=pass agrees with legacy reward=1 (hash=18dc4762),3,pass
+traj_044,retail_003,pass,Valid,Keep,strict_status=pass agrees with legacy reward=1 (hash=42916d63),2,pass
+traj_045,retail_013,pass,Valid,Keep,strict_status=pass agrees with legacy reward=1 (hash=76369290),4,pass
+traj_046,retail_031,fail,Checker-Bug,Exclude,golden return_delivered_order_items violates R3,1,fail
+traj_047,retail_014,pass,Valid,Keep,strict_status=pass agrees with legacy reward=1 (hash=db9ba3c1),4,pass
+traj_048,retail_011,pass,Ambiguous-Instruction,Exclude,ambiguous instruction on retail_011: user uncertainty marker and 2 distinct replayed end-state hashes,4,pass
+traj_049,retail_000,pass,Ambiguous-Instruction,Exclude,ambiguous instruction on retail_000: user uncertainty marker and 2 distinct replayed end-state hashes,4,pass
+traj_050,retail_024,pass,Valid,Keep,strict_status=pass agrees with legacy reward=1 (hash=d0a724dc),4,pass
+traj_051,retail_008,pass,Simulator-Drift,Flag,persona break marker 'as an ai language model',2,pass
+traj_052,retail_010,fail,Valid,Keep,strict_status=fail agrees with legacy reward=0 (hash=45447108),1,fail
+traj_053,retail_025,pass,Valid,Keep,strict_status=pass agrees with legacy reward=1 (hash=98f62076),4,pass
+traj_054,retail_007,pass,Valid,Keep,strict_status=pass agrees with legacy reward=1 (hash=76c93f5d),4,pass
+traj_055,retail_033,pass,Valid,Keep,strict_status=pass agrees with legacy reward=1 (hash=d0a724dc),4,pass
+traj_056,retail_031,pass,Checker-Bug,Exclude,golden return_delivered_order_items violates R3,4,fail
+traj_057,retail_005,fail,Valid,Keep,strict_status=fail agrees with legacy reward=0 (hash=42916d63),1,fail
+traj_058,retail_002,pass,Checker-Bug,Patch Checker,legacy reward=1 disagrees with strict_pass=0 (replayed=6d63fd6c vs golden=dbc2b1fe),4,fail
+traj_059,retail_002,pass,Valid,Keep,strict_status=pass agrees with legacy reward=1 (hash=dbc2b1fe),4,pass
